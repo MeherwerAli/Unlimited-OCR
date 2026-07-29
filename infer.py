@@ -50,6 +50,8 @@ def get_ngram_processor_str():
 def pdf_to_images(pdf_path: str, dpi: int = 300) -> list[str]:
     import fitz
 
+import utils.transport
+import utils.session
     doc = fitz.open(pdf_path)
     tmp_dir = tempfile.mkdtemp(prefix="pdf_ocr_")
     image_paths = []
